@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.16, "y": 0.84 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_jiao_v01.jpg",
+  "image": "images/creatures/creature_jiao_v01.jpg",
   "imageClass": "",
   "imageAlt": "狡，犬身豹纹并生牛角、立于丰熟谷物间的玉山异兽工笔图",
   "imageTag": "犬身 · 豹文 · 牛角",

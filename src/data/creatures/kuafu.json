@@ -15,7 +15,7 @@
   "region": "海外北方",
   "mapPos": { "x": 0.58, "y": 0.1 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_kuafu_v01.jpg",
+  "image": "images/creatures/creature_kuafu_v01.jpg",
   "imageClass": "",
   "imageAlt": "夸父，手持木杖追逐红日、行于荒原山泽之间的古籍工笔图",
   "imageTag": "巨人 · 逐日 · 杖化邓林",

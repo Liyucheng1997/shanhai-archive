@@ -15,7 +15,7 @@
   "region": "东次二经",
   "mapPos": { "x": 0.82, "y": 0.34 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_qiuyu_v01.jpg",
+  "image": "images/creatures/creature_qiuyu_v01.jpg",
   "imageClass": "",
   "imageAlt": "犰狳，兔身鸟喙、鸱目蛇尾并伏地佯眠的东山异兽古籍工笔图",
   "imageTag": "兔身 · 鸟喙鸱目 · 蛇尾佯眠",

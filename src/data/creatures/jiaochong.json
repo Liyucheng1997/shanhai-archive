@@ -15,7 +15,7 @@
   "region": "中次六经",
   "mapPos": { "x": 0.64, "y": 0.48 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_jiaochong_v01.jpg",
+  "image": "images/creatures/creature_jiaochong_v01.jpg",
   "imageClass": "",
   "imageAlt": "骄虫，一具人身生有双首、周围蜂群与蜂巢环绕的中山蜂神古籍工笔图",
   "imageTag": "人身双首 · 螫虫之神 · 蜂蜜之庐",

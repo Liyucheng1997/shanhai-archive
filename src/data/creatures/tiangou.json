@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.3, "y": 0.84 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_tiangou_v01.jpg",
+  "image": "images/creatures/creature_tiangou_v01.jpg",
   "imageClass": "",
   "imageAlt": "天狗，阴山水边狸形白首、能够御凶的异兽古籍工笔图",
   "imageTag": "狸形 · 白首 · 御凶",

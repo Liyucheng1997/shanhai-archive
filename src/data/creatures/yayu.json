@@ -15,7 +15,7 @@
   "region": "北山首经",
   "mapPos": { "x": 0.56, "y": 0.08 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_yayu_v01.jpg",
+  "image": "images/creatures/creature_yayu_v01.jpg",
   "imageClass": "",
   "imageAlt": "窫窳，赤色牛身、人面马足的少咸山食人异兽古籍工笔图",
   "imageTag": "牛身 · 赤色人面 · 马足",

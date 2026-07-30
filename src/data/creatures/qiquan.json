@@ -15,7 +15,7 @@
   "region": "东次四经",
   "mapPos": { "x": 0.92, "y": 0.28 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_qiquan_v01.jpg",
+  "image": "images/creatures/creature_qiquan_v01.jpg",
   "imageClass": "",
   "imageAlt": "鬿雀，鸡身白首、鼠足虎爪的北号山食人怪鸟古籍工笔图",
   "imageTag": "鸡身白首 · 鼠足 · 虎爪",

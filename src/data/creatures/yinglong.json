@@ -15,7 +15,7 @@
   "region": "大荒东方",
   "mapPos": { "x": 0.9, "y": 0.34 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_yinglong_v01.jpg",
+  "image": "images/creatures/creature_yinglong_v01.jpg",
   "imageClass": "",
   "imageAlt": "应龙，有翼龙身盘旋于旱地雷云之间的古籍工笔神兽图",
   "imageTag": "有翼 · 杀蚩尤夸父 · 旱雨",

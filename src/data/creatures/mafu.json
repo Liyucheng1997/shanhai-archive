@@ -15,7 +15,7 @@
   "region": "中次二经",
   "mapPos": { "x": 0.54, "y": 0.58 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_mafu_v01.jpg",
+  "image": "images/creatures/creature_mafu_v01.jpg",
   "imageClass": "",
   "imageAlt": "马腹，人面虎身、行于蔓渠山竹林中的食人异兽古籍工笔图",
   "imageTag": "人面 · 虎身 · 婴儿声食人",

@@ -15,7 +15,7 @@
   "region": "西次四经",
   "mapPos": { "x": 0.22, "y": 0.62 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_qiongqi_v01.jpg",
+  "image": "images/creatures/creature_qiongqi_v01.jpg",
   "imageClass": "",
   "imageAlt": "穷奇，牛形猬毛、如狗吼叫的食人恶兽古籍工笔图",
   "imageTag": "牛形 · 猬毛 · 食人",

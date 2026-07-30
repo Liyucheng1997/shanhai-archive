@@ -15,7 +15,7 @@
   "region": "东次四经",
   "mapPos": { "x": 0.92, "y": 0.7 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_fei_v01.jpg",
+  "image": "images/creatures/creature_fei_v01.jpg",
   "imageClass": "",
   "imageAlt": "蜚，白首独目、牛身蛇尾并行经枯地的东山灾兽古籍工笔图",
   "imageTag": "牛身白首 · 独目蛇尾 · 枯竭疫兆",

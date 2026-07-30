@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.3, "y": 0.34 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_tulou_v01.jpg",
+  "image": "images/creatures/creature_tulou_v01.jpg",
   "imageClass": "",
   "imageAlt": "土蝼，昆仑山中羊形四角的食人异兽古籍工笔图",
   "imageTag": "羊形 · 四角 · 食人",

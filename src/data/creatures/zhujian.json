@@ -15,7 +15,7 @@
   "region": "北山首经",
   "mapPos": { "x": 0.28, "y": 0.1 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_zhujian_v01.jpg",
+  "image": "images/creatures/creature_zhujian_v01.jpg",
   "imageClass": "",
   "imageAlt": "诸犍，豹身长尾、人首牛耳独目并衔尾行走的古籍工笔图",
   "imageTag": "豹身长尾 · 人首牛耳 · 独目衔尾",

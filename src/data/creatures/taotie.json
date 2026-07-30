@@ -15,7 +15,7 @@
   "region": "北次二经",
   "mapPos": { "x": 0.36, "y": 0.14 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_taotie_v01.jpg",
+  "image": "images/creatures/creature_taotie_v01.jpg",
   "imageClass": "",
   "imageAlt": "饕餮狍鸮，羊身人面、目在腋下且虎齿人爪的食人异兽工笔图",
   "imageTag": "羊身人面 · 目在腋下 · 食人",

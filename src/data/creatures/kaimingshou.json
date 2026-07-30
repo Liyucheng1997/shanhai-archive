@@ -15,7 +15,7 @@
   "region": "海内西方",
   "mapPos": { "x": 0.18, "y": 0.34 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_kaimingshou_v01.jpg",
+  "image": "images/creatures/creature_kaimingshou_v01.jpg",
   "imageClass": "",
   "imageAlt": "开明兽，虎身九首且皆为人面的昆仑守门神兽古籍工笔图",
   "imageTag": "虎身 · 九首人面 · 昆仑",

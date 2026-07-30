@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.34, "y": 0.5 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_bo_v01.jpg",
+  "image": "images/creatures/creature_bo_v01.jpg",
   "imageClass": "",
   "imageAlt": "駮，白色马身黑尾、独角虎牙虎爪的食虎豹异兽古籍工笔图",
   "imageTag": "白马 · 独角 · 虎牙爪",

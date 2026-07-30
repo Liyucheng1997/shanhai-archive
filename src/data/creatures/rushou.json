@@ -15,7 +15,7 @@
   "region": "海外西方",
   "mapPos": { "x": 0.1, "y": 0.52 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_rushou_v01.jpg",
+  "image": "images/creatures/creature_rushou_v01.jpg",
   "imageClass": "",
   "imageAlt": "蓐收，左耳有蛇、乘两龙而行的西方古神工笔图",
   "imageTag": "左耳有蛇 · 乘两龙 · 西方",

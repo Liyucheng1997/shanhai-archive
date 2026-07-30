@@ -15,7 +15,7 @@
   "region": "海外西方",
   "mapPos": { "x": 0.12, "y": 0.42 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_xingtian_v01.jpg",
+  "image": "images/creatures/creature_xingtian_v01.jpg",
   "imageClass": "",
   "imageAlt": "刑天，无首而以乳为目、以脐为口，手执干戚起舞的古籍工笔图",
   "imageTag": "无首 · 乳目脐口 · 操干戚",

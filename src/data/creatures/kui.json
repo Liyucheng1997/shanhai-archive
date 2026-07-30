@@ -15,7 +15,7 @@
   "region": "大荒东方",
   "mapPos": { "x": 0.92, "y": 0.42 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_kui_v01.jpg",
+  "image": "images/creatures/creature_kui_v01.jpg",
   "imageClass": "",
   "imageAlt": "夔，苍身无角一足、出入海水则风雨雷鸣的古籍工笔兽图",
   "imageTag": "如牛 · 苍身无角 · 一足",

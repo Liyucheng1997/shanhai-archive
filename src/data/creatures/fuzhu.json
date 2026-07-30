@@ -15,7 +15,7 @@
   "region": "中次三经",
   "mapPos": { "x": 0.44, "y": 0.42 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_fuzhu_v01.jpg",
+  "image": "images/creatures/creature_fuzhu_v01.jpg",
   "imageClass": "",
   "imageAlt": "夫诸，生有四角的白鹿立于洪水漫涨山谷中的古籍工笔图",
   "imageTag": "白鹿 · 四角 · 邑中大水",

@@ -15,7 +15,7 @@
   "region": "东次四经",
   "mapPos": { "x": 0.94, "y": 0.5 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_dangkang_v01.jpg",
+  "image": "images/creatures/creature_dangkang_v01.jpg",
   "imageClass": "",
   "imageAlt": "当康，生有獠牙的豚形丰年瑞兽立于成熟稻田间的古籍工笔图",
   "imageTag": "豚形 · 有牙 · 大穰丰年",

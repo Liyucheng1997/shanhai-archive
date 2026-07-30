@@ -15,7 +15,7 @@
   "region": "中次八经 · 中次十一经",
   "mapPos": { "x": 0.6, "y": 0.7 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_zhen_v01.jpg",
+  "image": "images/creatures/creature_zhen_v01.jpg",
   "imageClass": "",
   "imageAlt": "鸩，雉形长尾、在瑶碧山岩石间捕食蜚虫的古籍工笔鸟图",
   "imageTag": "雉形 · 恒食蜚 · 中山鸩鸟",

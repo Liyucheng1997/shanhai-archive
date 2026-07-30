@@ -15,7 +15,7 @@
   "region": "北山首经",
   "mapPos": { "x": 0.48, "y": 0.1 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_menghuai_v01.jpg",
+  "image": "images/creatures/creature_menghuai_v01.jpg",
   "imageClass": "",
   "imageAlt": "孟槐，谯明山中貆形赤色长毛、能够御凶的异兽古籍工笔图",
   "imageTag": "如貆 · 赤豪 · 御凶",

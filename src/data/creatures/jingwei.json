@@ -15,7 +15,7 @@
   "region": "北次三经",
   "mapPos": { "x": 0.78, "y": 0.18 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_jingwei_v01.jpg",
+  "image": "images/creatures/creature_jingwei_v01.jpg",
   "imageClass": "",
   "imageAlt": "精卫，文首白喙赤足、衔石飞越东海的古籍工笔鸟图",
   "imageTag": "如乌 · 白喙赤足 · 衔石填海",

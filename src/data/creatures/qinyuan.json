@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.12, "y": 0.34 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_qinyuan_v01.jpg",
+  "image": "images/creatures/creature_qinyuan_v01.jpg",
   "imageClass": "",
   "imageAlt": "钦原，形如巨蜂、停于枯木上的昆仑剧毒异鸟古籍工笔图",
   "imageTag": "蜂形 · 大如鸳鸯 · 剧毒",

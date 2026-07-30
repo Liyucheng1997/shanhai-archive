@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.26, "y": 0.58 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_yingzhao_v01.jpg",
+  "image": "images/creatures/creature_yingzhao_v01.jpg",
   "imageClass": "",
   "imageAlt": "英招，人面马身、虎纹鸟翼并巡行槐江山的古神工笔图",
   "imageTag": "人面 · 马身虎文 · 鸟翼",

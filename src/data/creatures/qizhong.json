@@ -15,7 +15,7 @@
   "region": "中次十一经",
   "mapPos": { "x": 0.42, "y": 0.7 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_qizhong_v01.jpg",
+  "image": "images/creatures/creature_qizhong_v01.jpg",
   "imageClass": "",
   "imageAlt": "跂踵，鸮形独足并生猪尾、立于寂静复州山林的疫兆怪鸟古籍工笔图",
   "imageTag": "鸮形 · 一足彘尾 · 大疫之兆",

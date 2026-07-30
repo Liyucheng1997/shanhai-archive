@@ -15,7 +15,7 @@
   "region": "海外北方",
   "mapPos": { "x": 0.44, "y": 0.08 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_xiangliu_v01.jpg",
+  "image": "images/creatures/creature_xiangliu_v01.jpg",
   "imageClass": "",
   "imageAlt": "相柳，九首蛇身盘踞毒泽溪流中的古籍工笔异兽图",
   "imageTag": "九首 · 蛇身 · 毒泽",

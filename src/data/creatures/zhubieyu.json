@@ -15,7 +15,7 @@
   "region": "东次二经",
   "mapPos": { "x": 0.74, "y": 0.27 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_zhubieyu_v01.jpg",
+  "image": "images/creatures/creature_zhubieyu_v01.jpg",
   "imageClass": "",
   "imageAlt": "珠蟞鱼，肺叶状躯体生有眼睛、六足与珍珠的澧水异鱼古籍工笔图",
   "imageTag": "肺状有目 · 六足 · 有珠",

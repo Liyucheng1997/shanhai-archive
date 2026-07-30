@@ -15,7 +15,7 @@
   "region": "东次二经",
   "mapPos": { "x": 0.89, "y": 0.42 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_zhuru_v01.jpg",
+  "image": "images/creatures/creature_zhuru_v01.jpg",
   "imageClass": "",
   "imageAlt": "朱獳，狐身生有鱼鳍状双翼、立于耿山水碧之间的古籍工笔图",
   "imageTag": "狐身 · 鱼翼 · 见则国恐",

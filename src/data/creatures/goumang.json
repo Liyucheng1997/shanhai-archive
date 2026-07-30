@@ -15,7 +15,7 @@
   "region": "海外东方",
   "mapPos": { "x": 0.9, "y": 0.48 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_goumang_v01.jpg",
+  "image": "images/creatures/creature_goumang_v01.jpg",
   "imageClass": "",
   "imageAlt": "句芒，鸟身人面、乘两龙而来的东方春神古籍工笔图",
   "imageTag": "鸟身人面 · 乘两龙 · 东方",

@@ -15,7 +15,7 @@
   "region": "东次二经",
   "mapPos": { "x": 0.78, "y": 0.5 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_bibi_v01.jpg",
+  "image": "images/creatures/creature_bibi_v01.jpg",
   "imageClass": "",
   "imageAlt": "獙獙，狐身生有羽翼、在龟裂旱地仰首鸣叫的东山异兽古籍工笔图",
   "imageTag": "狐身 · 羽翼 · 鸿雁声旱兆",

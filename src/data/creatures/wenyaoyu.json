@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.32, "y": 0.7 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_wenyaoyu_v01.jpg",
+  "image": "images/creatures/creature_wenyaoyu_v01.jpg",
   "imageClass": "",
   "imageAlt": "文鳐鱼，苍纹白首赤喙、鱼身生鸟翼并于月夜飞行的古籍工笔图",
   "imageTag": "鲤形 · 鸟翼 · 夜飞",

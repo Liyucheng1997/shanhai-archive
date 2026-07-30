@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.1, "y": 0.78 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_xiwangmu_v01.jpg",
+  "image": "images/creatures/creature_xiwangmu_v01.jpg",
   "imageClass": "",
   "imageAlt": "西王母，蓬发戴胜、豹尾虎齿且仰首长啸的玉山古神工笔图",
   "imageTag": "人形 · 豹尾虎齿 · 戴胜",

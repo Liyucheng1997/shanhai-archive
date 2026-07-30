@@ -15,7 +15,7 @@
   "region": "西次三经",
   "mapPos": { "x": 0.22, "y": 0.42 },
   "geoConfidence": "none",
-  "image": "/images/creatures/creature_luwu_v01.jpg",
+  "image": "images/creatures/creature_luwu_v01.jpg",
   "imageClass": "",
   "imageAlt": "陆吾，人面虎身虎爪且生有九尾、守护昆仑帝都的古神工笔图",
   "imageTag": "人面 · 虎身虎爪 · 九尾",

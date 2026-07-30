@@ -15,7 +15,7 @@
   "region": "北山首经",
   "mapPos": { "x": 0.38, "y": 0.16 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_heluoyu_v01.jpg",
+  "image": "images/creatures/creature_heluoyu_v01.jpg",
   "imageClass": "",
   "imageAlt": "何罗鱼，谯水中只有一首却分生十条鱼身的古籍工笔图",
   "imageTag": "一首 · 十身 · 如犬鸣",

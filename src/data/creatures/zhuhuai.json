@@ -15,7 +15,7 @@
   "region": "北山首经",
   "mapPos": { "x": 0.62, "y": 0.16 },
   "geoConfidence": "low",
-  "image": "/images/creatures/creature_zhuhuai_v01.jpg",
+  "image": "images/creatures/creature_zhuhuai_v01.jpg",
   "imageClass": "",
   "imageAlt": "诸怀，牛身四角、人目猪耳的北岳食人异兽古籍工笔图",
   "imageTag": "牛身 · 四角 · 人目彘耳",

@@ -15,7 +15,7 @@ const CATALOGUE_PAGE_SIZE = 6
 function ShanHaiMap({ selected, onSelect }) {
   return (
     <div className="map-stage" aria-label="山海经异兽方位示意图">
-      <img className="map-bg-image" src="/images/Map.png" alt="" aria-hidden="true" />
+      <img className="map-bg-image" src="images/Map.png" alt="" aria-hidden="true" />
 
       <span className="region-label rl-north">北 · 海外大荒</span>
       <span className="region-label rl-west">西山</span>
